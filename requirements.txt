@@ -1,0 +1,8 @@
+langchain
+langchain-groq
+langchain-community
+tavily-python
+python-dotenv
+langgraph
+chromadb
+pandas
